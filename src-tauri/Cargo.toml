@@ -417,7 +417,7 @@ keyring = { version = "4", features = ["windows-native-keyring-store"] }
 # to match uiautomation's own transitive `windows = 0.62.2` to avoid duplicate
 # trees. Feature set is the minimum needed for the input + window-metrics work
 # in `automation/platform/uia/input.rs`.
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
     "Win32_Foundation",
     "Win32_UI_Input_KeyboardAndMouse",
     "Win32_UI_WindowsAndMessaging",

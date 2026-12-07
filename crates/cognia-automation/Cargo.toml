@@ -87,7 +87,7 @@ tempfile.workspace = true
 uiautomation = { version = "0.25", features = ["event", "process"] }
 # Direct windows-rs for SendInput / display-topology / power / DWM. Feature set
 # matches src-tauri (superset of what automation + sandbox need).
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
     "Win32_Foundation",
     "Win32_UI_Input_KeyboardAndMouse",
     "Win32_UI_WindowsAndMessaging",

@@ -27,7 +27,7 @@ base64.workspace = true
 bytes.workspace = true
 clap = { workspace = true, features = ["derive", "env"] }
 cognia-tenant-auth = { path = "../cognia-tenant-auth", features = ["grants", "oidc"] }
-deadpool-postgres = "0.14"
+deadpool-postgres = "0.15"
 futures-util = { workspace = true }
 parking_lot.workspace = true
 object_store = { version = "0.14", default-features = false, features = ["aws-base", "reqwest", "ring", "fs"] }
