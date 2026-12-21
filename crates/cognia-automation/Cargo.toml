@@ -76,7 +76,7 @@ tokio-tungstenite = { workspace = true, features = ["rustls-tls-native-roots", "
 
 # Cross-platform screenshot for non-macOS backends. macOS app-session capture
 # is implemented with ScreenCaptureKit in `native/macos/screen_capture.m`.
-xcap = "0.9.8"
+xcap = "0.10.1"
 
 tempfile.workspace = true
 
@@ -84,10 +84,10 @@ tempfile.workspace = true
 
 [target."cfg(target_os = \"windows\")".dependencies]
 # UI Automation — pins windows = 0.62.2 (matched below to avoid a duplicate tree).
-uiautomation = { version = "0.25", features = ["event", "process"] }
+uiautomation = { version = "0.26", features = ["event", "process"] }
 # Direct windows-rs for SendInput / display-topology / power / DWM. Feature set
 # matches src-tauri (superset of what automation + sandbox need).
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
     "Win32_Foundation",
     "Win32_UI_Input_KeyboardAndMouse",
     "Win32_UI_WindowsAndMessaging",
