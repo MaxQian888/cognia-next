@@ -55,8 +55,8 @@ futures-util = { workspace = true }
 # `fs` is used by workspace_runtime_backend; it used to arrive only through
 # tauri's feature unification, which `--no-default-features` removes.
 tokio = { workspace = true, features = ["macros", "rt-multi-thread", "process", "sync", "time", "io-util", "fs"] }
-bollard = { version = "0.21", optional = true }
-kube = { version = "4", default-features = false, features = ["client", "ws", "runtime", "rustls-tls"], optional = true }
+bollard = { version = "0.22", optional = true }
+kube = { version = "5", default-features = false, features = ["client", "ws", "runtime", "rustls-tls"], optional = true }
 k8s-openapi = { version = "0.28", features = ["v1_32"], optional = true }
 reqwest = { workspace = true, features = ["json", "rustls-no-provider"], optional = true }
 # Shared proxy policy (ADR-0067). Optional and feature-gated so the crate
