@@ -59,7 +59,7 @@ cognia-secrets = { path = "../cognia-secrets" }
 
 [target.'cfg(windows)'.dependencies]
 # DPAPI (`CryptUnprotectData`) unwraps Chromium's `os_crypt.encrypted_key`.
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Security_Cryptography",
 ] }
